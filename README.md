@@ -19,3 +19,11 @@ Cookie Cats is a mobile puzzle game where players hit time gates as they progres
 
 ## Dashboard
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/yonatan.tzur/viz/CookieCats_17962264159520/Dashboard1)
+
+## Files
+- cookie_cats_ab_test.ipynb: The main notebook containing the SQL data checks, Python data cleaning, statistical hypothesis tests, and final business recommendations.
+
+## How to run
+1. Download the dataset ([Mobile Games A/B Testing - Cookie Cats](https://www.kaggle.com/datasets/yufengsui/mobile-games-ab-testing)) from Kaggle and save `cookie_cats.csv`.
+2. Open `cookie_cats_ab_test.ipynb` in Google Colab.
+3. Run the cells from top to bottom and upload the CSV file when prompted.
